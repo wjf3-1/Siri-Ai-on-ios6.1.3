@@ -1,0 +1,9 @@
+Package: com.aisiri6.tweak
+Name: AI Siri 6
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Revive iOS 6.1.3 native SpringBoard Siri on iPhone 4s with direct OpenAI-compatible API support (built-in mbedTLS 3.6.2 TLS 1.2/1.3, no middleman server required).
+Maintainer: wjf
+Author: wjf
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader

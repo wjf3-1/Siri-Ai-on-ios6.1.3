@@ -1,0 +1,7 @@
+.theos/
+deps/
+packages/
+*.o
+*.log
+.DS_Store
+__pycache__/

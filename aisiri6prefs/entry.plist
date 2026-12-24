@@ -1,0 +1,9 @@
+{
+    entry = {
+        bundle = AISiri6Prefs;
+        cell = PSLinkCell;
+        detail = AISiri6RootListController;
+        isController = 1;
+        label = "AI Siri 6";
+    };
+}
