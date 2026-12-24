@@ -521,6 +521,6 @@ static void AISiriFinishRecordingAndTranscribe(AFConnection *conn) {
 %end
 
 %ctor {
-    NSLog(@"[AISiri6] Loaded into SpringBoard on iOS 6!");
+    NSLog(@"[AISiri6] Loaded into SpringBoard on iOS 6! (Made by 微积分)");
     AISiriEnsureSAObjectsLoaded();
 }

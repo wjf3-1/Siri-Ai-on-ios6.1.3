@@ -215,6 +215,15 @@
 			<key>label</key>
 			<string>注销重启桌面 (Respring)</string>
 		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerAlignment</key>
+			<integer>1</integer>
+			<key>footerText</key>
+			<string>AI Siri 6 v1.0.0 · 微积分制作
+GitHub: github.com/wjf3-1/AISiri6</string>
+		</dict>
 	</array>
 	<key>title</key>
 	<string>AI Siri 6</string>

@@ -1,5 +1,7 @@
 # AI Siri 6
 
+> **微积分制作 / Made by 微积分**
+
 **Revive the original iOS 6.1.3 SpringBoard Siri on iPhone 4s (`armv7`) with modern multimodal AI — with ZERO middleman server.**
 
 在 2011 年的 **iPhone 4s (iOS 6.1.3)** 上复活原汁原味的 SpringBoard 亚麻布 Siri，直接接入现代 OpenAI 兼容 / 千问多模态大模型，**无需任何中转服务器**，手机连上 Wi-Fi 即可独立运行。
